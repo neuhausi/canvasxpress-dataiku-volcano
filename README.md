@@ -1,5 +1,9 @@
 # CanvasXpress volcano plot — Dataiku standard webapp
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CanvasXpress](https://img.shields.io/badge/powered%20by-CanvasXpress-0a7cff.svg)](https://www.canvasxpress.org/)
+[![Platform: Dataiku](https://img.shields.io/badge/platform-Dataiku-1b2a4a.svg)](https://www.dataiku.com/)
+
 A drop-in [Dataiku](https://www.dataiku.com/) standard webapp that renders an
 interactive, publication-ready **volcano plot** from a differential-expression
 dataset in your project flow, powered by the
@@ -11,7 +15,16 @@ renders a fully interactive chart — zoom, hover, context menu, and a **Save**
 that embeds the complete data + config in the PNG so the figure is
 reproducible outside the platform.
 
-![volcano](examples/preview.png)
+## Screenshot
+
+![Volcano plot rendered by the CanvasXpress engine: down-regulated genes in blue
+and up-regulated genes in red, sized by fold change, with dashed log2FC and
+p-value threshold guides and the most significant genes labelled](examples/preview.png)
+
+*A native CanvasXpress render ([`examples/preview.png`](examples/preview.png)) of
+the included 800-gene sample. Down-regulated genes are blue, up-regulated red,
+no-change grey; point size encodes fold-change magnitude and the dashed guides
+mark the ±log2FC and p-value cutoffs.*
 
 > No DE table handy? Open [`examples/standalone.html`](examples/standalone.html)
 > in any browser — it inlines a synthetic 800-gene payload and renders the exact
