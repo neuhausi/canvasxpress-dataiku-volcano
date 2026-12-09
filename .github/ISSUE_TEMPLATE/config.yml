@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: CanvasXpress engine
+    url: https://www.canvasxpress.org/
+    about: Questions about the CanvasXpress library itself (not this Dataiku webapp).
+  - name: Dataiku documentation
+    url: https://doc.dataiku.com/
+    about: Questions about Dataiku webapps, datasets, or dashboards.

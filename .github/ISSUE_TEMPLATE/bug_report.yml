@@ -1,0 +1,67 @@
+name: Bug report
+description: Report something that isn't working in the webapp or tools
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug. Please fill in what you can.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see? Include the toolbar status text or any error message.
+      placeholder: The chart didn't render / the backend returned an error...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Loaded dataset ...
+        2. Opened the webapp ...
+        3. Set cutoffs to ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it occur?
+      options:
+        - Dataiku webapp (backend.py)
+        - Dataiku webapp (frontend / rendering)
+        - standalone.html preview
+        - tools/ (transform.py or make_sample.py)
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: dataiku-version
+    attributes:
+      label: Dataiku version
+      placeholder: "e.g. 13.x"
+  - type: input
+    id: engine-version
+    attributes:
+      label: CanvasXpress engine version
+      description: Pinned version, or "dist (rolling)" if using the default CDN path.
+      placeholder: "e.g. 76.4 or dist (rolling)"
+  - type: textarea
+    id: console
+    attributes:
+      label: Browser console / backend log output
+      description: Paste any relevant console errors or backend logs.
+      render: shell
+  - type: textarea
+    id: data-shape
+    attributes:
+      label: Input data shape (optional)
+      description: Column names and a few representative rows (no private data).
