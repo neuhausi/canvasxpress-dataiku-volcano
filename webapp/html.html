@@ -1,0 +1,23 @@
+<!-- Paste into the webapp "HTML" editor panel -->
+<div class="cx-app">
+  <div class="cx-toolbar">
+    <span class="cx-title">Volcano plot</span>
+    <label>log2FC cutoff
+      <input id="cx-fc" type="number" value="1" step="0.1" min="0" style="width:64px">
+    </label>
+    <label>p-value cutoff
+      <input id="cx-p" type="number" value="0.05" step="0.01" min="0" max="1" style="width:72px">
+    </label>
+    <button id="cx-reload">Apply</button>
+    <span id="cx-status"></span>
+  </div>
+
+  <div id="cx-holder">
+    <canvas id="cx" width="900" height="560" aria-label="Volcano plot"></canvas>
+  </div>
+</div>
+
+<!-- CanvasXpress engine. Pin a version for reproducibility (see docs/SETUP.md)
+     or self-host the two files in a Dataiku managed folder / static files. -->
+<link rel="stylesheet" href="https://www.canvasxpress.org/dist/canvasXpress.css"/>
+<script src="https://www.canvasxpress.org/dist/canvasXpress.min.js"></script>

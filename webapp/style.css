@@ -1,0 +1,11 @@
+/* Paste into the webapp "CSS" editor panel */
+.cx-app      { font-family: system-ui, -apple-system, sans-serif; padding: 12px; }
+.cx-toolbar  { display: flex; gap: 16px; align-items: center; flex-wrap: wrap;
+               margin-bottom: 10px; }
+.cx-title    { font-weight: 600; font-size: 15px; margin-right: 8px; }
+.cx-toolbar label  { font-size: 13px; color: #333; display: flex; gap: 6px;
+                     align-items: center; }
+.cx-toolbar button { cursor: pointer; padding: 4px 12px; }
+#cx-status   { color: #666; font-size: 13px; }
+#cx-holder   { width: 100%; max-width: 960px; }
+#cx          { width: 100%; height: auto; }
